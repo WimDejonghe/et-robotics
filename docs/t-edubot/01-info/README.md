@@ -17,7 +17,7 @@ Zie pdf document op Toledo met de bouwinstructies. Maak enkel de EduBot: Base, d
 Realisatie: 
 
 </p>
-<p style="color:white; margin:10px">(1) Maak een rijdende robot die vooruit kan rijden zolang de robot in zijn rijrichting niet dichter komt dan 30cm van een obstakel. </p>
+<p style="color:white; margin:10px">(1) Maak een rijdende robot die vooruit kan rijden zolang de robot in zijn rijrichting niet dichter komt dan 30cm van een obstakel. Werk vanaf nu met een MotorPair. Verklaar!</p>
 
 
 </div>
@@ -41,7 +41,7 @@ Realisatie:
 Realisatie: 
 
 </p>
-<p style="color:white; margin:10px">(3) Maak een uitbreiding op het vorige zodat de robot daarna exact een bocht maakt van 90°.(meet de wiel tussenafstand : hoeveel rotaties moet het ene wiel draaien als het andere stilstaat om het voertuig 90° te laten draaien? Maak hiervoor de nodige berekeningen&tekeningen en neem deze op in uw verslag). Let op: Als je niet ASYNCHROON werkt, dan zal je genoeg SLEEP tijd moeten gebruiken tussen de verschillende stappen om te voorkomen dat de volgende stap al wordt uitgevoerd zonder dat de vorige is afgewerkt!! Een andere oplossing is natuurlijk statements ASYNCHROON  laten uitvoeren. Verklaar.</p>
+<p style="color:white; margin:10px">(3) Maak een uitbreiding op het vorige zodat de robot daarna exact een bocht maakt van 90°.(meet de wiel tussenafstand : hoeveel rotaties moet het ene wiel draaien als het andere stilstaat om het voertuig 90° te laten draaien? Maak hiervoor de nodige berekeningen&tekeningen en neem deze op in uw verslag). Let op: Werk steeds met ASYNC!! Verklaar.</p>
 
 <p style="color:white; margin:10px">
 Het 90° draaien van de robot zou je ook kunnen nagaan door de ingebouwde gyrosensor te gebruiken. In deze opdracht en in volgende is het draaien op die manier niet toegelaten!! 
