@@ -9,6 +9,29 @@ Zie pdf document op Toledo met de bouwinstructies. Maak enkel de EduBot: Base, d
 
 ![example image](./images/1.png "EduBot: Base")
 
+## Motorpaar
+
+Soms kan het interessant zijn om de motoren per paar aan te sturen om een voertuig te laten rijden.
+
+Dit kan zo:
+
+![example image](./images/2.png "Motorpaar")
+
+## Uitdaging
+
+***
+<div style="background-color:darkgreen; text-align:left; vertical-align:left; padding:15px;">
+<p style="color:lightgreen; margin:10px">
+Opdracht: 
+
+</p>
+<p style="color:white; margin:10px">Wat is de steering parameter? Wat zijn de waarden die je hieraan kan geven? Wat is het rijgedrag van het voertuig nu? Test hier veel waarden uit en trek je conclusie.</p>
+
+
+</div>
+
+***
+
 ## Uitdaging
 
 ***
@@ -51,18 +74,18 @@ Het 90° draaien van de robot zou je ook kunnen nagaan door de ingebouwde gyrose
 !!! Maak van de twee acties (rijden en bocht) twee verschillende functies waarbij je telkens enkele parameters meegeeft. Bij de functie "rijden" geef je als eerste attribuut mee de richting van het rijden en als tweede attribuut de afstand in cm. Voorbeeld van aanroepen functie:
 </p>
 <ul>
-<li style="color:red; margin:10px">rijden("naar_links", 20)</li>
-<li style="color:red; margin:10px">rijden("naar_rechts", 20)</li>
+<li style="color:red; margin:10px">rijden("naar_voor", 20)</li>
+<li style="color:red; margin:10px">rijden("naar_achter", 20)</li>
 </ul>
 <p style="color:white; margin:10px">
 Van de tweede functie "bocht" doe je hetzelfde maar het eerste attribuut draairichting en het tweede het aantal graden die de robot moet draaien. Let wel: naar_links wil zeggen dat het linkerwiel het rotatiepunt is, naar rechts : dan is het rechterwiel het rotatiepunt. Voorbeeld:
 </p>
 <ul>
-<li style="color:red; margin:10px">bocht("naar_voor", 90)</li>
-<li style="color:red; margin:10px">bocht("naar_achter", 90)</li>
+<li style="color:red; margin:10px">bocht("naar_links", 90)</li>
+<li style="color:red; margin:10px">bocht("naar_rechts", 90)</li>
 </ul>
 <p style="color:white; margin:10px">
-In deze opdracht roep je de functies alleen zo aan : rijden("naar_voor", 20) en bocht("naar_voor", 90)
+In deze opdracht roep je de functies alleen zo aan : rijden("naar_voor", 20) en bocht("naar_links", 90)
 </p>
 
 </div>
@@ -82,25 +105,3 @@ Realisatie:
 
 ***
 
-## Motorpaar
-
-Soms kan het interessant zijn om de motoren per paar aan te sturen om een voertuig te laten rijden.
-
-Dit kan zo:
-
-![example image](./images/2.png "Motorpaar")
-
-## Uitdaging
-
-***
-<div style="background-color:darkgreen; text-align:left; vertical-align:left; padding:15px;">
-<p style="color:lightgreen; margin:10px">
-Opdracht: 
-
-</p>
-<p style="color:white; margin:10px">Wat is de steering parameter? Wat zijn de waarden die je hieraan kan geven? Wat is het rijgedrag van het voertuig nu? Test hier veel waarden uit en trek je conclusie.</p>
-
-
-</div>
-
-***
