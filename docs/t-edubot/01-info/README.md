@@ -51,15 +51,15 @@ Het 90° draaien van de robot zou je ook kunnen nagaan door de ingebouwde gyrose
 !!! Maak van de twee acties (rijden en bocht) twee verschillende functies waarbij je telkens enkele parameters meegeeft. Bij de functie "rijden" geef je als eerste attribuut mee de richting van het rijden en als tweede attribuut de afstand in cm. Voorbeeld van aanroepen functie:
 </p>
 <ul>
-<li>rijden("naar_links", 20)</li>
-<li>rijden("naar_rechts", 20)</li>
+<li style="color:red; margin:10px">rijden("naar_links", 20)</li>
+<li style="color:red; margin:10px">rijden("naar_rechts", 20)</li>
 </ul>
 <p style="color:white; margin:10px">
 Van de tweede functie "bocht" doe je hetzelfde maar het eerste attribuut draairichting en het tweede het aantal graden die de robot moet draaien. Let wel: naar_links wil zeggen dat het linkerwiel het rotatiepunt is, naar rechts : dan is het rechterwiel het rotatiepunt. Voorbeeld:
 </p>
 <ul>
-<li>bocht("naar_voor", 90)</li>
-<li>bocht("naar_achter", 90)</li>
+<li style="color:red; margin:10px">bocht("naar_voor", 90)</li>
+<li style="color:red; margin:10px">bocht("naar_achter", 90)</li>
 </ul>
 <p style="color:white; margin:10px">
 In deze opdracht roep je de functies alleen zo aan : rijden("naar_voor", 20) en bocht("naar_voor", 90)
