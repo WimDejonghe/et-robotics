@@ -22,6 +22,7 @@ Opdracht:
 
 </p>
 <p style="color:white; margin:10px">Zorg dat dit en continu proces is, maar zorg in de cyclus voor een korte wachttijd (omdat naar de console iets printen, een beetje tijd nodig is, en de microcontroller in de HUB veel sneller werkt). LET OP: Het meetbereik van de krachtsensor is 0-10N. IS DIT OOK DE WAARDE ALS JE DE FORCE methode aanroept en deze print?????</p>
+<p style="color:white; margin:10px">Als er zoals hier iets wordt geprint naar de console, neem dan altijd een screenshot op in het verslag van die output als voorbeeld!!</p>
 </div>
 
 ***
