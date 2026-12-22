@@ -53,8 +53,17 @@ Realisatie:
 
 </p>
 <p style="color:white; margin:10px">(2) Maak een programma zodat de robot exact 20cm vooruit rijd (aantal rotaties bepalen en diameter van het wiel, 5,6cm??). Trek hiervoor twee lijnen met plakband op de grond met de juiste tussenafstand.</p>
-
-
+<p style="color:white; margin:10px">
+!!! Maak van deze acties (bocht) een aparte functie met twee parameters. Bij de functie "rijden" geef je als eerste attribuut mee de richting van het rijden en als tweede attribuut de afstand in cm. Voorbeeld van aanroepen functie:
+</p>
+<ul>
+<li style="color:red; margin:10px">rijden("naar_voor", 20)</li>
+<li style="color:red; margin:10px">rijden("naar_achter", 20)</li>
+</ul>
+</p>
+<p style="color:white; margin:10px">
+Voer verschillende vormen van aanroepen van deze functie uit en controleer de juiste werking.
+</p>
 </div>
 
 ***
@@ -71,21 +80,15 @@ Het 90° draaien van de robot zou je ook kunnen nagaan door de ingebouwde gyrose
 </p>
 
 <p style="color:white; margin:10px">
-!!! Maak van de twee acties (rijden en bocht) twee verschillende functies waarbij je telkens enkele parameters meegeeft. Bij de functie "rijden" geef je als eerste attribuut mee de richting van het rijden en als tweede attribuut de afstand in cm. Voorbeeld van aanroepen functie:
-</p>
-<ul>
-<li style="color:red; margin:10px">rijden("naar_voor", 20)</li>
-<li style="color:red; margin:10px">rijden("naar_achter", 20)</li>
-</ul>
-<p style="color:white; margin:10px">
-Van de tweede functie "bocht" doe je hetzelfde maar het eerste attribuut draairichting en het tweede het aantal graden die de robot moet draaien. Let wel: naar_links wil zeggen dat het linkerwiel het rotatiepunt is, naar rechts : dan is het rechterwiel het rotatiepunt. Voorbeeld:
+!!! Maak van de tweede actie (bocht) ook een aparte functie met twee parameters. 
+Van de tweede functie "bocht" bepaalt het eerste attribuut de draairichting en het tweede het aantal graden die de robot moet draaien. Let wel: naar_links wil zeggen dat het linkerwiel het rotatiepunt is, naar rechts : dan is het rechterwiel het rotatiepunt. Voorbeeld:
 </p>
 <ul>
 <li style="color:red; margin:10px">bocht("naar_links", 90)</li>
 <li style="color:red; margin:10px">bocht("naar_rechts", 90)</li>
 </ul>
 <p style="color:white; margin:10px">
-In deze opdracht roep je de functies alleen zo aan : rijden("naar_voor", 20) en bocht("naar_links", 90)
+In deze opdracht roep je dus de functies alleen zo aan : rijden("naar_voor", 20) en bocht("naar_links", 90)
 </p>
 
 </div>
@@ -98,7 +101,7 @@ In deze opdracht roep je de functies alleen zo aan : rijden("naar_voor", 20) en 
 Realisatie: 
 
 </p>
-<p style="color:white; margin:10px">(4) Maak een uitbreiding op vorige zodat de robot een vierkant kan rijden.</p>
+<p style="color:white; margin:10px">(4) Maak een uitbreiding op vorige zodat de robot een vierkant kan rijden. Maak gebruik van een for-loop waarin de vorige functies worden aangeroepen. </p>
 
 
 </div>
