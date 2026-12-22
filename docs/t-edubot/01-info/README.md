@@ -54,7 +54,7 @@ Realisatie:
 </p>
 <p style="color:white; margin:10px">(2) Maak een programma zodat de robot exact 20cm vooruit rijd (aantal rotaties bepalen en diameter van het wiel, 5,6cm??). Trek hiervoor twee lijnen met plakband op de grond met de juiste tussenafstand.</p>
 <p style="color:white; margin:10px">
-!!! Maak van deze acties (bocht) een aparte functie met twee parameters. Bij de functie "rijden" geef je als eerste attribuut mee de richting van het rijden en als tweede attribuut de afstand in cm. Voorbeeld van aanroepen functie:
+!!! Maak van deze actie (rijden) een aparte functie met twee parameters. Bij de functie "rijden" geef je als eerste attribuut mee de richting van het rijden en als tweede attribuut de afstand in cm. Voorbeeld van aanroepen functie:
 </p>
 <ul>
 <li style="color:red; margin:10px">rijden("naar_voor", 20)</li>
@@ -81,7 +81,7 @@ Het 90° draaien van de robot zou je ook kunnen nagaan door de ingebouwde gyrose
 
 <p style="color:white; margin:10px">
 !!! Maak van de tweede actie (bocht) ook een aparte functie met twee parameters. 
-Van de tweede functie "bocht" bepaalt het eerste attribuut de draairichting en het tweede het aantal graden die de robot moet draaien. Let wel: naar_links wil zeggen dat het linkerwiel het rotatiepunt is, naar rechts : dan is het rechterwiel het rotatiepunt. Voorbeeld:
+Van deze tweede functie "bocht" bepaalt het eerste attribuut de draairichting en het tweede het aantal graden die de robot moet draaien. Let wel: naar_links wil zeggen dat het linkerwiel het rotatiepunt is, naar rechts : dan is het rechterwiel het rotatiepunt. Voorbeeld:
 </p>
 <ul>
 <li style="color:red; margin:10px">bocht("naar_links", 90)</li>
