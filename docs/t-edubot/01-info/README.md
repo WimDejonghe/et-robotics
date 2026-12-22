@@ -60,7 +60,7 @@ Realisatie:
 <li style="color:red; margin:10px">rijden("naar_voor", 20)</li>
 <li style="color:red; margin:10px">rijden("naar_achter", 20)</li>
 </ul>
-</p>
+
 <p style="color:white; margin:10px">
 Voer verschillende vormen van aanroepen van deze functie uit en controleer de juiste werking.
 </p>
